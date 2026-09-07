@@ -1,0 +1,22 @@
+{
+    "wavepack": "SND_LYC_WB_END",
+    "type": 1,
+    "disableLevel2": 0,
+    "levels": [
+        [
+            {
+                "volume": 90,
+                "distanceMinA": 10,
+                "distanceMaxA": 35,
+                "soundFlags": 0,
+                "playPriority": 0,
+                "constValue0": 0,
+                "delay": 0,
+                "constValue2": 0,
+                "wavePath": "ARTIFACTS\\LYC_WB_ENDxxxxx.wav"
+            }
+        ],
+        [],
+        []
+    ]
+}

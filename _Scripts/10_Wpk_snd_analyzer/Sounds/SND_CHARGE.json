@@ -1,0 +1,66 @@
+{
+    "wavepack": "SND_CHARGE",
+    "type": 1,
+    "disableLevel2": 0,
+    "levels": [
+        [
+            {
+                "volume": 90,
+                "distanceMinA": 10,
+                "distanceMaxA": 35,
+                "soundFlags": 0,
+                "playPriority": 0,
+                "constValue0": 0,
+                "delay": 0,
+                "constValue2": 0,
+                "wavePath": "ARTIFACTS\\SND_CHARGE_1xxxxxx.wav"
+            },
+            {
+                "volume": 90,
+                "distanceMinA": 10,
+                "distanceMaxA": 35,
+                "soundFlags": 0,
+                "playPriority": 0,
+                "constValue0": 0,
+                "delay": 0,
+                "constValue2": 0,
+                "wavePath": "ARTIFACTS\\SND_CHARGE_2xxxxxx.wav"
+            },
+            {
+                "volume": 90,
+                "distanceMinA": 10,
+                "distanceMaxA": 35,
+                "soundFlags": 0,
+                "playPriority": 0,
+                "constValue0": 0,
+                "delay": 0,
+                "constValue2": 0,
+                "wavePath": "ARTIFACTS\\SND_CHARGE_3xxxxxx.wav"
+            },
+            {
+                "volume": 90,
+                "distanceMinA": 10,
+                "distanceMaxA": 35,
+                "soundFlags": 0,
+                "playPriority": 0,
+                "constValue0": 0,
+                "delay": 0,
+                "constValue2": 0,
+                "wavePath": "ARTIFACTS\\SND_CHARGE_4xxxxxx.wav"
+            },
+            {
+                "volume": 90,
+                "distanceMinA": 10,
+                "distanceMaxA": 35,
+                "soundFlags": 0,
+                "playPriority": 0,
+                "constValue0": 0,
+                "delay": 0,
+                "constValue2": 0,
+                "wavePath": "ARTIFACTS\\SND_CHARGE_5xxxxxx.wav"
+            }
+        ],
+        [],
+        []
+    ]
+}

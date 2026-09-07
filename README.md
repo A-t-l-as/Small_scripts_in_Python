@@ -35,6 +35,9 @@ Tutaj będę wrzucać małe skrypty napisane w Pythonie, które dużo robią.
   
 - **Repair_map_name_script**  
   Skrypty służą do pozbywania się znaków, które uniemożliwiają uruchomienie mapy w edytorze Ks.
+ 
+- **Wpk_snd_analyzer**
+  Skrypt służacy do sprawdzenia najdłuższych możliwych wpisów w wavepackach w postaci .json (wpk)(sounds).
   
 ---
 
@@ -73,5 +76,8 @@ Here I will post small scripts written in Python that do a lot.
 
 - **Repair_map_name_script**  
   These scripts are used to remove characters that prevent the map from running in the Ks editor.
+
+- **Wpk_snd_analyzer**
+  A script for checking the longest possible entries in WavePack files in .json format (wpk)(sounds).
 
 ---
