@@ -38,6 +38,9 @@ Tutaj będę wrzucać małe skrypty napisane w Pythonie, które dużo robią.
  
 - **Wpk_snd_analyzer**
   Skrypt służacy do sprawdzenia najdłuższych możliwych wpisów w wavepackach w postaci .json (wpk)(sounds).
+ 
+- **Bin_file_to_csv**
+  Skrypt służący do eksportowania surowych bajtów z pliku binarnego do pliku .csv. Posiada wiele przydatnych przełączników.
   
 ---
 
@@ -80,4 +83,8 @@ Here I will post small scripts written in Python that do a lot.
 - **Wpk_snd_analyzer**
   A script for checking the longest possible entries in WavePack files in .json format (wpk)(sounds).
 
+- **Bin_file_to_csv**
+  A script for exporting raw bytes from a binary file to a .csv file. It has many useful options.
+  
+  
 ---
