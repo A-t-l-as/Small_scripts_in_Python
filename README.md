@@ -42,6 +42,9 @@ Tutaj będę wrzucać małe skrypty napisane w Pythonie, które dużo robią.
 - **Bin_file_to_csv**
   Skrypt służący do eksportowania surowych bajtów z pliku binarnego do pliku .csv. Posiada wiele przydatnych przełączników.
   
+- **Compare_directories_recursively**
+  Skrypt do masowego porównywania plików z dwóch katalogów, ale dodatkowo wchodzi we wszystkie podkatalogi i porównuje struktury katalogów.
+  
 ---
 
 ## 🇬🇧 Description
@@ -86,5 +89,7 @@ Here I will post small scripts written in Python that do a lot.
 - **Bin_file_to_csv**
   A script for exporting raw bytes from a binary file to a .csv file. It has many useful options.
   
+- **Compare_directories_recursively**
+  A script for batch comparing files from two directories; it also enters all subdirectories and compares directory structures.
   
 ---
