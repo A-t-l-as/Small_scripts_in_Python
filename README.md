@@ -45,6 +45,9 @@ Tutaj będę wrzucać małe skrypty napisane w Pythonie, które dużo robią.
 - **Compare_directories_recursively**
   Skrypt do masowego porównywania plików z dwóch katalogów, ale dodatkowo wchodzi we wszystkie podkatalogi i porównuje struktury katalogów.
   
+- **Make_dir_and_move_to_dir**
+  Skrypt tworzący katalogi o nazwach odpowiadającym plikom w bierzącym katalogu i przenoszący je do tych katalogów.
+  
 ---
 
 ## 🇬🇧 Description
@@ -91,5 +94,8 @@ Here I will post small scripts written in Python that do a lot.
   
 - **Compare_directories_recursively**
   A script for batch comparing files from two directories; it also enters all subdirectories and compares directory structures.
+  
+- **Make_dir_and_move_to_dir**
+  A script that creates directories with names matching the files in the current directory and moves the files into those directories.
   
 ---
