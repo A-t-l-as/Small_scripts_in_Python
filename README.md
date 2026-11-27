@@ -36,16 +36,16 @@ Tutaj będę wrzucać małe skrypty napisane w Pythonie, które dużo robią.
 - **Repair_map_name_script**  
   Skrypty służą do pozbywania się znaków, które uniemożliwiają uruchomienie mapy w edytorze Ks.
  
-- **Wpk_snd_analyzer** 
+- **Wpk_snd_analyzer**  
   Skrypt służacy do sprawdzenia najdłuższych możliwych wpisów w wavepackach w postaci .json (wpk)(sounds).
  
-- **Bin_file_to_csv** 
+- **Bin_file_to_csv**  
   Skrypt służący do eksportowania surowych bajtów z pliku binarnego do pliku .csv. Posiada wiele przydatnych przełączników.
   
-- **Compare_directories_recursively** 
+- **Compare_directories_recursively**  
   Skrypt do masowego porównywania plików z dwóch katalogów, ale dodatkowo wchodzi we wszystkie podkatalogi i porównuje struktury katalogów.
   
-- **Make_dir_and_move_to_dir** 
+- **Make_dir_and_move_to_dir**  
   Skrypt tworzący katalogi o nazwach odpowiadającym plikom w bierzącym katalogu i przenoszący je do tych katalogów.
   
 ---
@@ -86,16 +86,16 @@ Here I will post small scripts written in Python that do a lot.
 - **Repair_map_name_script**  
   These scripts are used to remove characters that prevent the map from running in the Ks editor.
 
-- **Wpk_snd_analyzer** 
+- **Wpk_snd_analyzer**  
   A script for checking the longest possible entries in WavePack files in .json format (wpk)(sounds).
 
-- **Bin_file_to_csv** 
+- **Bin_file_to_csv**  
   A script for exporting raw bytes from a binary file to a .csv file. It has many useful options.
   
-- **Compare_directories_recursively** 
+- **Compare_directories_recursively**  
   A script for batch comparing files from two directories; it also enters all subdirectories and compares directory structures.
   
-- **Make_dir_and_move_to_dir** 
+- **Make_dir_and_move_to_dir**  
   A script that creates directories with names matching the files in the current directory and moves the files into those directories.
   
 ---
